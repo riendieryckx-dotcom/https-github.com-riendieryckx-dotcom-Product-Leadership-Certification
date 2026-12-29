@@ -1,6 +1,6 @@
 # My Strategy: Product Leadership Final Project by Rien Dieryckx
 
-> My final project for Product School's **Product Leadership** certification. One scenario, **Fable Growth** (B2C) or **Meridian Foundations** (B2B), or my own instructor-approved initiative, taken from a board-ready product strategy to a complete business case across six in-class labs.
+> My final project for Product School's **Product Leadership** certification. My scenario is **Meridian Foundations** (B2B), taken from a board-ready product strategy to a complete business case across six in-class labs.
 
 This is a **template repo**. Click **Use this template → Create a new repository**, name it something like `product-leadership-final`, leave it **Public** (the Final Project Deliverables Builder reads your files straight from GitHub), and fill in one folder per deliverable as you go. This is an **individual project**: your work is yours alone.
 
@@ -21,7 +21,7 @@ This is a **template repo**. Click **Use this template → Create a new reposito
 
 _What is your scenario, where will you play, and what is the single hard bet you're making?_
 
-___
+In **Meridian Foundations**, I play on the job site of Meridian's existing enterprise customers, where a mobile capture layer (photo, ambient voice recognition and AI) files every field input under the right RFI, cost code and subcontractor by itself, and my hard bet is that for 12 months the Foundations team builds no analytics, ERP integrations or top-10 features, except analytics on the new field features themselves.
 
 ## How to submit
 
